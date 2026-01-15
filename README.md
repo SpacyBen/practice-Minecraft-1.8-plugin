@@ -1,7 +1,7 @@
-# practice-Minecraft-1.8-plugin
+# ⛏practice-Minecraft-1.8-plugin⛏
 heres where i practice my minecraft programming plugin.
 
-Commands
+💎Commands
 - /tpBow - gives you a tp bow
 - /die or /die (name) - kill yourself or other player.
 - flower - gives you a flower.
