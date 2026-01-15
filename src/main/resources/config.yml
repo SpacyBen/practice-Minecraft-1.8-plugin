@@ -1,0 +1,11 @@
+join-message: '&a+ &0%player% &e&lHas join the server'
+welcome-message: '&dWelcome to the game Stupid bitch as pinoy nigga'
+joined-message: '&cNo Welcome Message Tripple B!'
+fav-food-message: '&aYour favorite foods are:'
+bow-name: '&cTP &2Bow!'
+bow-message: '&bTeleported to the &2certain location!'
+foods:
+  - 'Banana'
+  - 'Mango'
+  - 'Orange'
+food-cd: 12

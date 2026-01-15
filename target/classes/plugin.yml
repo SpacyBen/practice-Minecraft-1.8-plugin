@@ -1,0 +1,64 @@
+name: test
+version: 1.0-SNAPSHOT
+main: com.ben.test1.main
+api-version: 1.8
+
+commands:
+  die:
+    description: Kill yourself or another player
+    usage: /die <player>
+    aliases: [dies]
+  flower:
+    description: give you 2 flower
+    usage: /<command>
+  menu:
+    description: open menu
+    usage: /<command>
+  lb:
+    description: lootbag command
+    usage: /<command>
+  fly:
+    description: Allow fly
+    usage: /<command>
+
+  tpBow:
+    description: Teleports you to the arrow location
+    usage: /<command>
+
+  foods:
+    description: show all food and feed
+    usage: /<command>
+
+  god-mode:
+    description: Toggle god mode
+    usage: /god-mode <player>
+    aliases: [god]
+
+  joinmessagechange:
+    description: change already joined player message
+    usage: /<command>
+
+  repeat:
+    description: Repeat a message
+    usage: /repeat <text>
+
+  setspawn:
+    description: Set spawn point
+    usage: /<command>
+
+  spawn:
+    description: spawn to the spawnpoint
+    usage: /<command>
+
+permissions:
+  repeat.use:
+    description: Allows use of /repeat
+    default: op
+
+  god.use:
+    description: Allows use of /god-mode
+    default: op
+
+  die.use:
+    description: Allows use of /die
+    default: op
